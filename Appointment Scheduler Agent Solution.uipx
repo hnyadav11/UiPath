@@ -1,0 +1,23 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "18b9c56d-b8b4-48c9-03ad-08deb80f3118",
+  "Projects": [
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Appointment Check Workflow/project.uiproj",
+      "Id": "153a2d06-186a-45a5-b77a-3d74e3d60bbe"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Appointment Scheduler Agent/project.uiproj",
+      "Id": "f0872177-629e-4197-bb44-1973987e7d40"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Appointment Reply Workflow/project.uiproj",
+      "Id": "00836c84-79fd-468b-a1eb-042010af19f7"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}
